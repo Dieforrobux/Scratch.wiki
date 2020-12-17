@@ -1,6 +1,7 @@
-Welcome to the Scratch wiki!First things first,we gotta go over the **Disclaimer.This wiki is only for people who don't know what scratch is or need some help on coding .** And with that out of the way,Let's get into it!Scratch is a thriving community making and working on projects.So for a start hit "Join scratch".From there you will just need to follow the steps I tell you. 
 
-# Join Scratch
+Welcome to the Scratch wiki!First things first,we gotta go over the **Disclaimer.This wiki is only for people who don't know what scratch is or need some help on coding .** And with that out of the way,Let's get into it!Scratch is a thriving community making and working on projects.So for a start hit "Join scratch".From there you will just need to follow the steps I tell you.
+
+ # Join Scratch
 
 First,click "Join Scratch".
 
@@ -22,7 +23,18 @@ Go to gmail([Gmail](gmail.com)) then check your inbox. If you don't see it resen
 
 # Commenting and Sharing, Love and Faving.
 
-You probably know this though but Faving (on scratch) means favoriting. 
+You probably know this though but Faving (on scratch) means favoriting.
 
-## Commenting
+ ## Commenting
 
+So now you can comment! Look for some projects and comment on them (No cursing (scratch doesn't allow) (No Private part things (You could get reported)
+
+ ## Sharing.
+
+Now when you share. Everybody can see it. You can unshare when you go to the Mail that has a yellow S on in. Its called my stuff. And you can unshare. You can make Animations,Games,Storys,And others. Don't curse, Don't add Private parts. None of the things Scratch allows ( go to [Community guidelines](https://scratch.mit.edu/community-guidelines)).
+
+ ## Loving
+Now when you love a project. It probably means you like the project alot.
+
+## Faving
+Now you you fav a project. You like the project so much
