@@ -1,4 +1,4 @@
 Alright.Lets start out.
 
 # The Scratch Editor Page
-The scratch editor has alot of stuff.So to start off, look to your left.
+For now,look at the link.[Scratch editor](scratch.mit.edu/projects/editor/)
