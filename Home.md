@@ -19,7 +19,7 @@ From there,do what scratch tells you to do.
 
 When you get to the **Email** part of Join scratch,add your gmail like this: [account]@gmail.com (Don't tell me or anyone!!)
 
-Go to gmail([Gmail](gmail.com)) then check your inbox. If you don't see it resend the email from scratch. Make sure you made a account. If you see it scroll down to check the "Verify Email." If it doesn't work resend. If it works then Check scratch you should be able to comment,share,love,and Fav.
+Go to gmail([Gmail](https://gmail.com)) then check your inbox. If you don't see it resend the email from scratch. Make sure you made a account. If you see it scroll down to check the "Verify Email." If it doesn't work resend. If it works then Check scratch you should be able to comment,share,love,and Fav.
 
 # Commenting and Sharing, Love and Faving.
 
@@ -37,4 +37,4 @@ Now when you share. Everybody can see it. You can unshare when you go to the Mai
 Now when you love a project. It probably means you like the project alot.
 
 ## Faving
-Now you you fav a project. You like the project so much
+Now you you fav a project. You like the project so much.
