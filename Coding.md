@@ -15,3 +15,7 @@ Here's some basic code!: `When green flag clicked move 10 steps` (not `c` `o` `n
 
 See the little thing written on it,"costumes"?
 
+Click on it.There you can draw and do other stuff.The only paint tool I will teach you is the-
+
+### Paint tool
+Use it to draw. 
