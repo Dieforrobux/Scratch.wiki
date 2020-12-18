@@ -73,4 +73,9 @@ This person [0014049](https://scratch.mit.edu/users/0014049/) Has been banned be
 When you Mass Report. Many people report a project but there was no reason to report the project.
 They don't appreciate a person's time to run a project.
 
+# Forums
+You discuss things about scratch. 
+If it's non-related to scratch.
+the Scratch Team will shut the forum down as you can.
+
 End of the Home page for the **_Scratch Wiki!_** Not the end.
