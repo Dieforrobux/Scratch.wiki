@@ -45,7 +45,7 @@ You can follow anyone you want even if you are a scratcher, New Scratcher,New Sc
 
 ## Followers.
 
-Now this is given to every user on scratch. Scroll down some on and person's profile and you click "View all" Due to IP Banned I can't show it with an link. Until April 2021 I will be able to show it. (I think it will happen) Lemme put a example link here [https://scratch.mit.edu/[user]/followers/](https://scratch.mit.edu/[user]/followers/)
+Now this is given to every user on scratch. Scroll down some on and person's profile and you click "View all" Due to IP Banned I can't show it with an link. Until April 2021 I will be able to show it. (I think it will happen) Lemme put a example link here [https://scratch.mit.edu/[user]/followers/](https://scratch.mit.edu/[user]/followers/) for example, [My account](https://scratch.mit.edu/users/Dieforrobux)
 
 ## When you get a follow (not talking about fame)
 Now when you get a follow on scratch, You get some fame.
