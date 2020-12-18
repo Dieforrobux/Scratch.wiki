@@ -50,3 +50,25 @@ Now this is given to every user on scratch. Scroll down some on and person's pro
 ## When you get a follow (not talking about fame)
 Now when you get a follow on scratch, You get some fame.
 those people/person will not get a message from your message that whatever you do (on scratch).
+
+# Commenting
+When you comment on someone's profile/studio/project,
+They get a message.
+If the comment is bad.
+They could report it.
+The Scratch Team will check the report.
+And if the comment is bad, You will get a warning on scratch.
+You could give feedback though!
+
+# Report
+When you report someone. It should be necessary and reasonable to report the comment/forum post/studio post,
+The Scratch Team will check the post.
+
+## False Reporting
+When you false report. You could get banned or blocked.
+Its not good to be false reporting, False reporting is when you report for no reason.
+This person [0014049](https://scratch.mit.edu/users/0014049/) Has been banned because of false reporting/mass reporting
+
+## Mass Reporting
+When you Mass Report. Many people report a project but there was no reason to report the project.
+They don't appreciate a person's time to run a project.
