@@ -9,7 +9,7 @@ Left click stuff to do things.
 
 Use the blocks on the left to do stuff with your character. Click the very bottom at left down. And you can use extensions!
 
-Here's some basic code!: `When green flag clicked move 10 steps` (not `c` `o` `n` `n` `e` `c` `t` `e` `d`)
+Here's some basic code!: `When green flag clicked move 10 steps` (`n`o`t` `c` `o` `n` `n` `e` `c` `t` `e` `d`)
 
 # Costumes
 
