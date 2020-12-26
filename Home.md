@@ -76,6 +76,6 @@ They don't appreciate a person's time to run a project.
 # Forums
 You discuss things about scratch. 
 If it's non-related to scratch.
-the Scratch Team will shut the forum down as you can.
+the Scratch Team will shut the forum down as you can. (shut down forum by st proof: they really shut down my own forum)
 
-End of the Home page for the **_Scratch Wiki!_** Not the end.
+# Profiles.
