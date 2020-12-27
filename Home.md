@@ -31,7 +31,7 @@ So now you can comment! Look for some projects and comment on them (No cursing (
 
  ## Sharing.
 
-Now when you share. Everybody can see it. You can unshare when you go to the Mail that has a yellow S on in. Its called my stuff. And you can unshare. You can make Animations,Games,Storys,And others. Don't curse, Don't add Private parts. None of the things DOESN'T Scratch allows ( go to [Community guidelines](https://scratch.mit.edu/community-guidelines)).
+Now when you share. Everybody can see it. You can unshare when you go to the Mail that has a yellow S on in. Its called my stuff. And you can unshare. You can make Animations,Games,Storys,And others. Don't curse, Don't add Private parts. None of the things DOESN'T Scratch allow ( go to [Community guidelines](https://scratch.mit.edu/community-guidelines)).
 
  ## Loving
 Now when you love a project. It probably means you like the project alot.
