@@ -1,0 +1,1 @@
+Changed to add profiles and updates every single week from sunday.
