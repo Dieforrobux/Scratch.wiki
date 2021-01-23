@@ -93,3 +93,16 @@ Check the people they follow
 And the last the people who comment on their profile.
 
 
+Oh, Your probably asking what's that mail up there.
+Click this [Scratch - Mail](https://scratch.mit.edu/messages)
+
+# Mail' and messages
+Now that i told you the click on that link. I will have to explain everything.
+So when you get a follow... Check on your icon on the top right. Scroll down, If you see following don't click "View all" 
+If you see followers Click "View all" and then you will see your followers go up.
+But be careful! You can **LOSE** your _followers_ because _can_ _unfollow_ you!
+
+## Love and fav
+So when someone loves and favorites your project. They like it. I go around viewing over 200 projects.
+
+Ending here, Will review.
