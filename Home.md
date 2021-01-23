@@ -6,13 +6,13 @@ Welcome to the Scratch wiki!First things first,we gotta go over the **Disclaimer
 Remember, if i put a circle or a star you need it to create scratch account.
 First,click "Join Scratch".
 
-* Next,in the text bubble insert [your username].
+* Next,in the text bubble insert [your username]. ### 
 
 * Now insert your password.(Don't tell me or anybody!) 
 
-* Do it again,except in the confirm box for your password.(Again,don't tell me or anybody!)
+* Do it again,except in the confirm box for your password.(Again,don't tell me or anybody!) 
 
-Go to this link and do what I told you to do. Link: [Join Scratch](https://scratch.mit.edu/join)
+Go to this link and do what I told you to do. Link: [Join Scratch](https://scratch.mit.edu/join) 
 
 * When it asks for your country put in it [Don't tell anybody!]
 
@@ -92,4 +92,4 @@ Check the studios they follow.
 Check the people they follow
 And the last the people who comment on their profile.
 
-I will update it soon Bye!
+
